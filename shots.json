@@ -1,0 +1,6 @@
+[
+  { "name": "1-start.jpg", "query": "?shot=start&seed=7" },
+  { "name": "2-race.jpg", "query": "?shot=race&seed=7" },
+  { "name": "3-move.jpg", "query": "?shot=move&seed=7" },
+  { "name": "4-finish.jpg", "query": "?shot=finish&seed=7" }
+]
